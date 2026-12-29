@@ -1,0 +1,6 @@
+[
+  { "file": "1-cover.jpg", "query": "?shot=cover&seed=1" },
+  { "file": "2-play.jpg", "query": "?shot=play&seed=1" },
+  { "file": "3-sweep.jpg", "query": "?shot=sweep&seed=1" },
+  { "file": "4-score.jpg", "query": "?shot=score&seed=1" }
+]

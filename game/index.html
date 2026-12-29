@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050d20">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; style-src 'unsafe-inline'; img-src data:">
+  <meta name="description" content="Sweep through four ends under the northern lights in this overhead curling match.">
+  <title>Aurora Curling — Stones of the Long Night</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; height: 100dvh; background: #050d20; display: grid; place-items: center; overflow: hidden }
+    canvas { display: block; width: min(100vw, 177.77778dvh); aspect-ratio: 16/9; touch-action: none; user-select: none }
+  </style>
+</head>
+<body>
+  <canvas width="1280" height="720" aria-label="Aurora Curling. Play four ends against the yellow skip or try six Challenge Shots." aria-describedby="controls">
+    This game requires a browser with Canvas support.
+  </canvas>
+  <p hidden id="controls">Press Enter to play a match or C for Challenge Shots. Choose a challenge with the arrows and Enter. After a challenge, Enter retries and N plays the next shot. Escape backs out of challenges. Aim with the mouse or vertical arrows. Use A and D to set curl, hold and release Space to throw, then brush with the mouse. P pauses and M toggles sound. Press Enter after scoring to continue.</p>
+  <noscript>Enable JavaScript to play Aurora Curling.</noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
